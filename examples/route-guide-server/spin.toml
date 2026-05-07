@@ -15,6 +15,7 @@ component = "grpc-inbound-test"
 [component.grpc-inbound-test]
 source = "target/wasm32-wasip1/release/grpc_inbound_test.wasm"
 allowed_outbound_hosts = ["https://www.fermyon.com"]
+sqlite_databases = ["default"]
 [component.grpc-inbound-test.build]
 command = "cargo build --target wasm32-wasip1 --release"
 watch = ["src/**/*.rs", "Cargo.toml"]

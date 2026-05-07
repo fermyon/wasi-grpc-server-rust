@@ -11,15 +11,10 @@ crate-type = ["cdylib"]
 
 [dependencies]
 anyhow = "1"
-async-stream = "0.3.6"
 futures = "0.3.31"
 prost = "0.13.5"
-wasi-grpc-server = { path = "../.." }
-spin-executor = "5.0.0"
-spin-sdk =  "5.0.0"
+spin-sdk = { version = "6", features = ["grpc"] }
 tonic = { version = "0.13.1", features = ["codegen", "prost", "router"], default-features = false}
-wasi = "=0.13.1"
-wasi-hyperium = "0.3.0"
 
 [build-dependencies]
 tonic-build = { version = "0.13.1", features = ["prost"] }
